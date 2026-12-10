@@ -6,7 +6,7 @@
   // Clave publica de RF Audio Pro (las claves se firman con la clave privada, que solo tiene Rafael).
   // Mientras sea null, la licencia esta desactivada y la app funciona completa.
   const LIC_PUB = 'H_-6tFEsPeTZ_9VFVyRb1EuUbZ91ZFs0kkwauBBy53U.AfTwin69lnXzAEPHREhTfwsRzhO0TG-eZQBXYnhdVcg';   // firma de RF Audio Pro
-  const DEMO_DAYS = 14;
+  const DEMO_DAYS = 15;
   const LIC_CONTACT = 'RF Audio Pro';
   const PRODUCTS = { solo: 'ShowKeys Solo', full: 'ShowKeys Full', pack: 'ShowKeys Solo + Full' };
 
