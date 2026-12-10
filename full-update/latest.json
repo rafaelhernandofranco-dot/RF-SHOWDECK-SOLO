@@ -1,7 +1,7 @@
 {
-  "version": "1.7.24",
-  "notes": "Las fotos importadas se ven completas en la tecla",
-  "bundle": "bundle-1.7.24.json",
-  "sha256": "66dfa92c4fdfbc4cbdd861c9f0bc25d9e160780cfa0fc5a8a2ea48f4608d7f7a",
-  "date": "2026-11-17"
+  "version": "1.7.25",
+  "notes": "Demo de 15 días",
+  "bundle": "bundle-1.7.25.json",
+  "sha256": "2eec7f6688aeed2439a7a041e456e7bc3780d0b76cd304f6f7a656ff48fbd139",
+  "date": "2026-12-10"
 }
